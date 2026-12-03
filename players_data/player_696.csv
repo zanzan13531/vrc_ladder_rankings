@@ -109,6 +109,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-07-03,singles,NA,24,Kumar,Ramachandran
 2026-08-17,singles,NA,24,Kumar,Ramachandran
 2026-08-17,doubles,NA,24,Kumar,Ramachandran
+2026-12-02,singles,NA,24,Kumar,Ramachandran
 2026-08-24,singles,NA,26,Kumar,Ramachandran
 2026-09-01,singles,NA,28,Kumar,Ramachandran
 2026-10-05,mixed,1514,28,Kumar,Ramachandran
@@ -136,6 +137,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-10-26,mixed,1514,34,Kumar,Ramachandran
 2026-10-29,mixed,1514,34,Kumar,Ramachandran
 2026-12-01,mixed,1514,35,Kumar,Ramachandran
+2026-12-02,mixed,1514,35,Kumar,Ramachandran
 2026-09-29,singles,NA,36,Kumar,Ramachandran
 2026-11-02,mixed,1514,36,Kumar,Ramachandran
 2026-11-02,mixed,1514,36,Kumar,Ramachandran
@@ -582,6 +584,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-11-25,mixed,1633,137,Kumar,Ramachandran
 2026-11-26,mixed,1633,137,Kumar,Ramachandran
 2026-12-01,mixed,1633,139,Kumar,Ramachandran
+2026-12-02,mixed,1633,139,Kumar,Ramachandran
 2026-06-09,mixed,1514,146,Kumar,Ramachandran
 2026-06-11,mixed,1514,146,Kumar,Ramachandran
 2026-06-12,mixed,1514,148,Kumar,Ramachandran

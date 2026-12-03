@@ -23,6 +23,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2025-03-02,singles,NA,48,Marcus James,Tseng
 2025-03-04,singles,NA,49,Marcus James,Tseng
 2026-12-01,mixed,1433,49,Marcus James,Tseng
+2026-12-02,mixed,1433,49,Marcus James,Tseng
 2025-03-10,singles,NA,50,Marcus James,Tseng
 2025-03-17,singles,NA,51,Marcus James,Tseng
 2025-03-25,singles,NA,53,Marcus James,Tseng
@@ -427,11 +428,13 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-11-11,singles,NA,110,Marcus James,Tseng
 2026-11-16,singles,NA,110,Marcus James,Tseng
 2026-11-22,singles,NA,110,Marcus James,Tseng
+2026-12-02,singles,NA,110,Marcus James,Tseng
 2026-09-12,mixed,1433,111,Marcus James,Tseng
 2026-09-14,mixed,1433,111,Marcus James,Tseng
 2026-09-15,mixed,1433,111,Marcus James,Tseng
 2026-09-16,mixed,1433,111,Marcus James,Tseng
 2026-12-01,mixed,1489,111,Marcus James,Tseng
+2026-12-02,mixed,1489,111,Marcus James,Tseng
 2026-05-22,mixed,1433,112,Marcus James,Tseng
 2026-07-03,mixed,1433,112,Marcus James,Tseng
 2026-08-05,mixed,1433,113,Marcus James,Tseng
@@ -582,6 +585,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-04-01,mixed,1484,184,Marcus James,Tseng
 2026-04-02,mixed,1484,184,Marcus James,Tseng
 2026-12-01,mixed,1484,184,Marcus James,Tseng
+2026-12-02,mixed,1484,184,Marcus James,Tseng
 2026-05-02,mixed,1484,185,Marcus James,Tseng
 2026-05-05,mixed,1484,185,Marcus James,Tseng
 2026-05-05,mixed,1484,185,Marcus James,Tseng
