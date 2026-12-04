@@ -35,6 +35,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-03-12,mixed,1401,20,Cindy,Wong
 2026-12-01,mixed,1627,20,Cindy,Wong
 2026-12-02,mixed,1627,20,Cindy,Wong
+2026-12-03,mixed,1627,20,Cindy,Wong
 2026-01-30,mixed,1401,21,Cindy,Wong
 2026-02-03,mixed,1401,21,Cindy,Wong
 2026-02-05,mixed,1401,21,Cindy,Wong
@@ -470,6 +471,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-09-29,singles,NA,59,Cindy,Wong
 2026-12-01,mixed,1591,59,Cindy,Wong
 2026-12-02,mixed,1591,59,Cindy,Wong
+2026-12-03,mixed,1591,59,Cindy,Wong
 2025-04-06,mixed,1223,60,Cindy,Wong
 2025-04-07,mixed,1223,60,Cindy,Wong
 2025-04-10,mixed,1223,60,Cindy,Wong
@@ -829,6 +831,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-07-14,doubles,NA,87,Cindy,Wong
 2026-12-01,mixed,1579,87,Cindy,Wong
 2026-12-02,mixed,1579,87,Cindy,Wong
+2026-12-03,mixed,1579,87,Cindy,Wong
 2025-03-06,mixed,1094,88,Cindy,Wong
 2025-03-06,mixed,1094,88,Cindy,Wong
 2025-08-01,mixed,1223,88,Cindy,Wong
@@ -1267,6 +1270,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-11-26,mixed,1610,146,Cindy,Wong
 2026-12-01,mixed,1610,148,Cindy,Wong
 2026-12-02,mixed,1610,148,Cindy,Wong
+2026-12-03,mixed,1610,148,Cindy,Wong
 2026-06-09,mixed,1539,150,Cindy,Wong
 2026-06-11,mixed,1539,150,Cindy,Wong
 2026-08-17,mixed,1534,167,Cindy,Wong
