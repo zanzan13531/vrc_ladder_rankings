@@ -372,6 +372,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-09-10,mixed,1440,38,Candace,Vandemark
 2026-10-05,mixed,1251,38,Candace,Vandemark
 2026-10-08,mixed,1251,38,Candace,Vandemark
+2026-12-08,mixed,1251,38,Candace,Vandemark
 2025-04-14,mixed,1095,39,Candace,Vandemark
 2025-04-15,mixed,1095,39,Candace,Vandemark
 2025-04-17,mixed,1095,39,Candace,Vandemark
@@ -550,6 +551,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2025-07-18,mixed,1095,64,Candace,Vandemark
 2025-07-20,mixed,1095,64,Candace,Vandemark
 2025-07-24,mixed,1095,64,Candace,Vandemark
+2026-12-08,mixed,1440,64,Candace,Vandemark
 2025-08-22,mixed,1047,65,Candace,Vandemark
 2025-08-26,mixed,1047,65,Candace,Vandemark
 2025-08-27,mixed,1047,65,Candace,Vandemark
@@ -917,6 +919,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2025-12-12,mixed,1095,179,Candace,Vandemark
 2026-01-02,mixed,1095,179,Candace,Vandemark
 2026-05-22,mixed,1095,180,Candace,Vandemark
+2026-12-08,mixed,1095,180,Candace,Vandemark
 2026-05-29,mixed,1095,182,Candace,Vandemark
 2026-06-02,mixed,1095,182,Candace,Vandemark
 2025-11-28,mixed,1095,183,Candace,Vandemark
@@ -931,3 +934,4 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2025-03-17,mixed,1251,195,Candace,Vandemark
 2025-03-18,mixed,1251,195,Candace,Vandemark
 2025-03-20,mixed,1251,195,Candace,Vandemark
+2026-12-08,mixed,1647,213,Candace,Vandemark

@@ -14,6 +14,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-02-05,mixed,980,2,Sherry,Cai
 2026-04-10,mixed,980,3,Sherry,Cai
 2026-04-23,mixed,980,3,Sherry,Cai
+2026-12-08,mixed,980,3,Sherry,Cai
 2025-07-01,mixed,980,4,Sherry,Cai
 2025-07-02,mixed,980,4,Sherry,Cai
 2025-07-03,mixed,980,4,Sherry,Cai
@@ -389,6 +390,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-11-10,mixed,1584,42,Sherry,Cai
 2026-11-11,mixed,1584,42,Sherry,Cai
 2026-11-12,mixed,1584,42,Sherry,Cai
+2026-12-08,mixed,1572,42,Sherry,Cai
 2026-11-16,mixed,1584,44,Sherry,Cai
 2026-11-18,mixed,1584,44,Sherry,Cai
 2026-11-18,mixed,1584,44,Sherry,Cai
@@ -398,6 +400,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-12-01,mixed,1584,48,Sherry,Cai
 2026-12-02,mixed,1584,48,Sherry,Cai
 2026-12-03,mixed,1584,48,Sherry,Cai
+2026-12-08,mixed,1584,50,Sherry,Cai
 2026-08-17,mixed,1048,127,Sherry,Cai
 2026-08-20,mixed,1048,127,Sherry,Cai
 2026-08-22,mixed,1048,129,Sherry,Cai
@@ -660,6 +663,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2025-08-11,mixed,1048,155,Sherry,Cai
 2025-08-14,mixed,1048,155,Sherry,Cai
 2025-08-14,mixed,1048,155,Sherry,Cai
+2026-12-08,mixed,1048,156,Sherry,Cai
 2025-08-18,mixed,1048,157,Sherry,Cai
 2025-08-21,mixed,1048,157,Sherry,Cai
 2025-09-11,mixed,1048,157,Sherry,Cai
@@ -774,6 +778,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-12-01,mixed,1551,187,Sherry,Cai
 2026-12-02,mixed,1551,187,Sherry,Cai
 2026-12-03,mixed,1551,187,Sherry,Cai
+2026-12-08,mixed,1551,189,Sherry,Cai
 2026-08-05,mixed,1572,192,Sherry,Cai
 2026-08-03,mixed,1572,201,Sherry,Cai
 2026-08-02,mixed,1572,202,Sherry,Cai

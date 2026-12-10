@@ -44,6 +44,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2025-07-22,doubles,NA,13,Whitney,Shing
 2025-12-02,doubles,NA,13,Whitney,Shing
 2025-12-05,doubles,NA,13,Whitney,Shing
+2026-12-08,doubles,NA,13,Whitney,Shing
 2025-04-15,doubles,NA,14,Whitney,Shing
 2025-04-28,doubles,NA,14,Whitney,Shing
 2025-04-28,doubles,NA,14,Whitney,Shing
@@ -458,6 +459,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-10-15,mixed,1242,102,Whitney,Shing
 2026-01-30,mixed,1242,103,Whitney,Shing
 2026-10-12,mixed,1242,103,Whitney,Shing
+2026-12-08,mixed,1533,103,Whitney,Shing
 2026-02-09,mixed,1242,104,Whitney,Shing
 2026-02-10,mixed,1242,104,Whitney,Shing
 2026-02-12,mixed,1242,104,Whitney,Shing
@@ -533,6 +535,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2025-06-04,singles,NA,117,Whitney,Shing
 2025-06-07,singles,NA,117,Whitney,Shing
 2025-06-12,singles,NA,117,Whitney,Shing
+2026-12-08,mixed,1242,117,Whitney,Shing
 2025-06-17,singles,NA,119,Whitney,Shing
 2025-06-21,singles,NA,119,Whitney,Shing
 2025-06-23,singles,NA,120,Whitney,Shing
@@ -650,6 +653,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-11-16,singles,NA,147,Whitney,Shing
 2026-11-22,singles,NA,147,Whitney,Shing
 2026-12-02,singles,NA,147,Whitney,Shing
+2026-12-08,singles,NA,147,Whitney,Shing
 2026-09-12,mixed,1346,149,Whitney,Shing
 2026-09-14,mixed,1346,149,Whitney,Shing
 2026-09-15,mixed,1346,149,Whitney,Shing
@@ -792,6 +796,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2025-12-02,mixed,1346,170,Whitney,Shing
 2025-12-05,mixed,1346,170,Whitney,Shing
 2025-12-05,mixed,1346,170,Whitney,Shing
+2026-12-08,mixed,1346,170,Whitney,Shing
 2025-11-01,mixed,1346,171,Whitney,Shing
 2025-11-05,mixed,1346,171,Whitney,Shing
 2026-05-29,mixed,1346,171,Whitney,Shing

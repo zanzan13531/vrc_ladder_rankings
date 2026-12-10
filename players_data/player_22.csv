@@ -75,6 +75,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-09-02,mixed,1507,44,Raymond,Wong
 2026-04-10,mixed,1507,45,Raymond,Wong
 2026-04-23,mixed,1507,45,Raymond,Wong
+2026-12-08,doubles,NA,45,Raymond,Wong
 2025-05-05,mixed,1276,46,Raymond,Wong
 2025-05-07,mixed,1276,46,Raymond,Wong
 2025-05-08,mixed,1276,46,Raymond,Wong
@@ -245,6 +246,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2025-09-12,mixed,910,72,Raymond,Wong
 2026-08-02,mixed,1507,72,Raymond,Wong
 2026-08-03,mixed,1507,72,Raymond,Wong
+2026-12-08,mixed,1507,72,Raymond,Wong
 2025-08-08,mixed,1276,73,Raymond,Wong
 2025-08-11,mixed,1276,73,Raymond,Wong
 2025-08-14,mixed,1276,73,Raymond,Wong
@@ -553,6 +555,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2025-02-06,mixed,910,130,Raymond,Wong
 2025-05-20,mixed,910,130,Raymond,Wong
 2025-11-25,doubles,NA,130,Raymond,Wong
+2026-12-08,mixed,910,130,Raymond,Wong
 2025-08-26,doubles,NA,131,Raymond,Wong
 2025-12-02,doubles,NA,131,Raymond,Wong
 2025-12-05,doubles,NA,131,Raymond,Wong

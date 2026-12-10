@@ -25,6 +25,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2025-12-19,mixed,1432,35,Saqib,Talewad
 2025-12-22,mixed,1432,35,Saqib,Talewad
 2025-12-31,mixed,1432,35,Saqib,Talewad
+2026-12-08,mixed,1580,35,Saqib,Talewad
 2026-01-02,mixed,1432,37,Saqib,Talewad
 2026-01-06,mixed,1432,37,Saqib,Talewad
 2026-01-07,mixed,1432,37,Saqib,Talewad
@@ -78,6 +79,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-02-05,mixed,1432,45,Saqib,Talewad
 2025-11-15,mixed,1424,46,Saqib,Talewad
 2025-11-20,mixed,1424,46,Saqib,Talewad
+2026-12-08,mixed,1631,46,Saqib,Talewad
 2026-02-09,mixed,1432,47,Saqib,Talewad
 2026-02-10,mixed,1432,47,Saqib,Talewad
 2026-02-12,mixed,1432,47,Saqib,Talewad
@@ -309,6 +311,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-12-01,mixed,1424,116,Saqib,Talewad
 2026-12-02,mixed,1424,116,Saqib,Talewad
 2026-12-03,mixed,1424,116,Saqib,Talewad
+2026-12-08,mixed,1424,118,Saqib,Talewad
 2026-08-20,mixed,1585,178,Saqib,Talewad
 2026-08-22,mixed,1585,179,Saqib,Talewad
 2026-08-24,mixed,1585,179,Saqib,Talewad
@@ -372,6 +375,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-11-16,mixed,1625,201,Saqib,Talewad
 2026-11-18,mixed,1625,201,Saqib,Talewad
 2026-11-18,mixed,1625,201,Saqib,Talewad
+2026-12-08,mixed,1585,201,Saqib,Talewad
 2026-11-22,mixed,1625,203,Saqib,Talewad
 2026-11-25,mixed,1625,203,Saqib,Talewad
 2026-11-26,mixed,1625,203,Saqib,Talewad
@@ -380,3 +384,4 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-12-02,mixed,1625,204,Saqib,Talewad
 2026-12-03,mixed,1625,204,Saqib,Talewad
 2026-11-11,mixed,1631,205,Saqib,Talewad
+2026-12-08,mixed,1625,205,Saqib,Talewad

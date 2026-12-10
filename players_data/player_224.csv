@@ -8,6 +8,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-12-01,mixed,1470,9,Lily,Zhang
 2026-12-02,mixed,1470,9,Lily,Zhang
 2026-12-03,mixed,1470,9,Lily,Zhang
+2026-12-08,mixed,1470,11,Lily,Zhang
 2026-11-09,mixed,1470,12,Lily,Zhang
 2026-11-10,mixed,1470,12,Lily,Zhang
 2026-11-11,mixed,1470,12,Lily,Zhang
@@ -852,6 +853,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-05-14,mixed,1397,107,Lily,Zhang
 2026-10-13,mixed,1400,107,Lily,Zhang
 2026-10-15,mixed,1400,107,Lily,Zhang
+2026-12-08,mixed,693,107,Lily,Zhang
 2025-08-08,mixed,815,108,Lily,Zhang
 2025-08-11,mixed,815,108,Lily,Zhang
 2025-08-14,mixed,815,108,Lily,Zhang
@@ -993,6 +995,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-08-05,mixed,1021,122,Lily,Zhang
 2026-09-21,mixed,1021,122,Lily,Zhang
 2026-09-22,mixed,1021,122,Lily,Zhang
+2026-12-08,mixed,1400,122,Lily,Zhang
 2025-06-09,mixed,1294,123,Lily,Zhang
 2026-07-03,mixed,1021,123,Lily,Zhang
 2025-05-20,mixed,1294,124,Lily,Zhang
@@ -1085,6 +1088,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2025-05-15,mixed,1096,142,Lily,Zhang
 2025-05-16,mixed,1096,142,Lily,Zhang
 2025-06-09,mixed,1074,142,Lily,Zhang
+2026-12-08,mixed,1021,142,Lily,Zhang
 2025-02-15,mixed,1096,143,Lily,Zhang
 2025-02-18,mixed,1096,143,Lily,Zhang
 2025-02-19,mixed,1096,143,Lily,Zhang
@@ -1254,6 +1258,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2025-10-21,doubles,NA,160,Lily,Zhang
 2025-10-28,doubles,NA,160,Lily,Zhang
 2026-11-30,doubles,NA,160,Lily,Zhang
+2026-12-08,doubles,NA,160,Lily,Zhang
 2025-08-18,mixed,1074,161,Lily,Zhang
 2025-08-21,mixed,1074,161,Lily,Zhang
 2025-09-11,mixed,1074,161,Lily,Zhang

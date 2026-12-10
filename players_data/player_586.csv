@@ -237,6 +237,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2025-10-13,singles,NA,90,Morgan,Chang
 2025-10-17,singles,NA,90,Morgan,Chang
 2026-03-17,doubles,NA,90,Morgan,Chang
+2026-12-08,mixed,1449,90,Morgan,Chang
 2025-05-29,doubles,NA,91,Morgan,Chang
 2025-05-30,doubles,NA,91,Morgan,Chang
 2025-10-24,singles,NA,91,Morgan,Chang
@@ -408,6 +409,8 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-11-22,singles,NA,120,Morgan,Chang
 2026-11-30,doubles,NA,120,Morgan,Chang
 2026-12-02,singles,NA,120,Morgan,Chang
+2026-12-08,singles,NA,120,Morgan,Chang
+2026-12-08,doubles,NA,120,Morgan,Chang
 2025-11-21,doubles,NA,121,Morgan,Chang
 2025-11-22,doubles,NA,121,Morgan,Chang
 2025-11-24,doubles,NA,122,Morgan,Chang
