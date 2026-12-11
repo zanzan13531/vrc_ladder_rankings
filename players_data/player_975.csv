@@ -256,6 +256,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-05-07,mixed,1406,24,William,Go
 2026-09-01,doubles,NA,25,William,Go
 2026-12-08,mixed,1406,25,William,Go
+2026-12-10,mixed,1406,25,William,Go
 2026-03-20,mixed,1406,26,William,Go
 2026-03-25,mixed,1406,26,William,Go
 2026-03-26,mixed,1406,26,William,Go
@@ -490,6 +491,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-01-17,mixed,1441,95,William,Go
 2026-01-20,mixed,1441,95,William,Go
 2026-07-03,mixed,1429,95,William,Go
+2026-12-10,mixed,1494,95,William,Go
 2026-01-11,mixed,1441,96,William,Go
 2026-01-13,mixed,1441,96,William,Go
 2026-01-13,mixed,1441,96,William,Go
@@ -855,6 +857,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-12-01,mixed,1511,186,William,Go
 2026-12-02,mixed,1511,186,William,Go
 2026-12-03,mixed,1511,186,William,Go
+2026-12-10,mixed,1511,186,William,Go
 2026-04-02,mixed,1511,187,William,Go
 2026-04-10,mixed,1511,187,William,Go
 2026-04-23,mixed,1511,187,William,Go
@@ -887,6 +890,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-12-01,mixed,1550,189,William,Go
 2026-12-02,mixed,1550,189,William,Go
 2026-12-03,mixed,1550,189,William,Go
+2026-12-10,mixed,1550,189,William,Go
 2025-05-09,doubles,NA,190,William,Go
 2025-05-10,doubles,NA,190,William,Go
 2026-05-22,mixed,1511,190,William,Go
