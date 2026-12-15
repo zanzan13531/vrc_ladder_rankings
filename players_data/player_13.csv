@@ -15,6 +15,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-11-10,mixed,1470,12,Samuel,Wadsworth
 2026-11-11,mixed,1470,12,Samuel,Wadsworth
 2026-11-12,mixed,1470,12,Samuel,Wadsworth
+2026-12-14,mixed,1470,13,Samuel,Wadsworth
 2025-02-03,mixed,498,14,Samuel,Wadsworth
 2025-02-05,mixed,498,14,Samuel,Wadsworth
 2025-02-06,mixed,498,14,Samuel,Wadsworth
@@ -550,6 +551,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-01-23,mixed,1082,103,Samuel,Wadsworth
 2026-01-27,mixed,1082,103,Samuel,Wadsworth
 2026-12-10,mixed,498,103,Samuel,Wadsworth
+2026-12-14,mixed,1647,103,Samuel,Wadsworth
 2025-03-06,mixed,912,104,Samuel,Wadsworth
 2025-03-06,mixed,912,104,Samuel,Wadsworth
 2026-01-02,mixed,1082,104,Samuel,Wadsworth
@@ -561,6 +563,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2025-03-04,mixed,912,105,Samuel,Wadsworth
 2025-03-05,mixed,912,105,Samuel,Wadsworth
 2026-01-29,mixed,1082,105,Samuel,Wadsworth
+2026-12-14,mixed,498,105,Samuel,Wadsworth
 2025-03-07,mixed,912,106,Samuel,Wadsworth
 2025-03-11,mixed,912,106,Samuel,Wadsworth
 2025-03-11,mixed,912,106,Samuel,Wadsworth
@@ -1061,6 +1064,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2025-08-18,mixed,1038,141,Samuel,Wadsworth
 2025-08-21,mixed,1038,141,Samuel,Wadsworth
 2026-11-05,mixed,1038,141,Samuel,Wadsworth
+2026-12-14,mixed,1082,141,Samuel,Wadsworth
 2025-06-09,mixed,1074,142,Samuel,Wadsworth
 2025-09-11,mixed,1038,142,Samuel,Wadsworth
 2026-06-05,mixed,1038,142,Samuel,Wadsworth
@@ -1142,6 +1146,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2025-07-14,mixed,1074,152,Samuel,Wadsworth
 2025-07-15,mixed,1074,152,Samuel,Wadsworth
 2025-07-17,mixed,1074,152,Samuel,Wadsworth
+2026-12-14,mixed,1038,152,Samuel,Wadsworth
 2025-03-06,mixed,1074,153,Samuel,Wadsworth
 2025-04-17,mixed,1074,153,Samuel,Wadsworth
 2025-07-20,mixed,1074,153,Samuel,Wadsworth

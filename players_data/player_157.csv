@@ -210,6 +210,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-01-29,mixed,962,45,Ella,Huang
 2026-03-13,mixed,1232,45,Ella,Huang
 2026-03-18,mixed,1232,45,Ella,Huang
+2026-12-14,mixed,962,45,Ella,Huang
 2025-06-20,mixed,962,46,Ella,Huang
 2025-06-24,mixed,962,46,Ella,Huang
 2025-06-26,mixed,962,46,Ella,Huang
@@ -410,6 +411,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2025-03-11,mixed,1232,70,Ella,Huang
 2025-03-11,mixed,1232,70,Ella,Huang
 2025-03-13,mixed,1232,70,Ella,Huang
+2026-12-14,mixed,1558,70,Ella,Huang
 2026-05-22,mixed,962,71,Ella,Huang
 2026-06-09,mixed,962,71,Ella,Huang
 2026-06-11,mixed,962,71,Ella,Huang
@@ -1278,6 +1280,8 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-12-02,singles,NA,191,Ella,Huang
 2026-12-08,singles,NA,191,Ella,Huang
 2026-12-08,mixed,1550,191,Ella,Huang
+2026-12-14,singles,NA,191,Ella,Huang
+2026-12-14,mixed,1550,191,Ella,Huang
 2025-02-03,mixed,1228,192,Ella,Huang
 2025-02-05,mixed,1228,192,Ella,Huang
 2025-02-06,mixed,1228,192,Ella,Huang
@@ -1306,6 +1310,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2025-03-20,mixed,1254,196,Ella,Huang
 2025-08-12,doubles,NA,196,Ella,Huang
 2026-12-08,mixed,1567,196,Ella,Huang
+2026-12-14,mixed,1567,196,Ella,Huang
 2025-08-19,doubles,NA,197,Ella,Huang
 2025-08-25,doubles,NA,197,Ella,Huang
 2026-08-03,mixed,1567,198,Ella,Huang

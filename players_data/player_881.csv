@@ -140,6 +140,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-02-10,doubles,NA,46,Kelvin,Ho
 2026-03-24,doubles,NA,46,Kelvin,Ho
 2026-03-28,doubles,NA,46,Kelvin,Ho
+2026-12-14,mixed,1229,46,Kelvin,Ho
 2025-02-04,singles,NA,47,Kelvin,Ho
 2025-02-05,singles,NA,47,Kelvin,Ho
 2025-02-11,singles,NA,47,Kelvin,Ho
@@ -279,6 +280,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-10-12,mixed,1583,65,Kelvin,Ho
 2026-10-13,mixed,1583,65,Kelvin,Ho
 2026-10-15,mixed,1583,65,Kelvin,Ho
+2026-12-14,singles,NA,65,Kelvin,Ho
 2026-08-05,mixed,1555,66,Kelvin,Ho
 2026-08-17,mixed,1555,66,Kelvin,Ho
 2026-08-20,mixed,1555,66,Kelvin,Ho
@@ -442,6 +444,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-05-14,singles,NA,82,Kelvin,Ho
 2026-05-17,singles,NA,82,Kelvin,Ho
 2026-10-12,mixed,1555,82,Kelvin,Ho
+2026-12-14,mixed,1583,82,Kelvin,Ho
 2025-06-20,mixed,1229,83,Kelvin,Ho
 2025-06-24,mixed,1229,83,Kelvin,Ho
 2025-06-26,mixed,1229,83,Kelvin,Ho
@@ -585,6 +588,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-11-22,mixed,1229,98,Kelvin,Ho
 2026-11-25,mixed,1229,98,Kelvin,Ho
 2026-11-26,mixed,1229,98,Kelvin,Ho
+2026-12-14,mixed,1555,98,Kelvin,Ho
 2025-04-21,mixed,1087,99,Kelvin,Ho
 2025-04-29,mixed,1087,99,Kelvin,Ho
 2025-05-01,mixed,1087,99,Kelvin,Ho
@@ -1106,6 +1110,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2025-12-12,mixed,1359,173,Kelvin,Ho
 2026-05-22,mixed,1359,173,Kelvin,Ho
 2026-12-08,mixed,1359,173,Kelvin,Ho
+2026-12-14,mixed,1359,173,Kelvin,Ho
 2025-10-17,mixed,1359,174,Kelvin,Ho
 2025-10-21,mixed,1359,174,Kelvin,Ho
 2025-11-07,mixed,1359,174,Kelvin,Ho
@@ -1179,7 +1184,9 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-12-01,mixed,1618,206,Kelvin,Ho
 2026-12-02,mixed,1618,206,Kelvin,Ho
 2026-12-03,mixed,1618,206,Kelvin,Ho
+2026-12-14,mixed,1618,206,Kelvin,Ho
 2026-12-08,mixed,1618,207,Kelvin,Ho
+2026-12-14,mixed,1648,209,Kelvin,Ho
 2026-12-10,mixed,1648,210,Kelvin,Ho
 2025-09-11,mixed,1359,221,Kelvin,Ho
 2025-07-04,mixed,1359,222,Kelvin,Ho

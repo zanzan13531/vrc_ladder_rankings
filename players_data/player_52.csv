@@ -3,6 +3,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-02-21,singles,NA,3,Chi-Ho,Ng
 2026-02-22,singles,NA,3,Chi-Ho,Ng
 2026-03-03,singles,NA,3,Chi-Ho,Ng
+2026-12-14,singles,NA,3,Chi-Ho,Ng
 2026-02-26,singles,NA,5,Chi-Ho,Ng
 2026-03-09,singles,NA,5,Chi-Ho,Ng
 2026-09-29,singles,NA,6,Chi-Ho,Ng
@@ -183,6 +184,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2025-11-04,singles,NA,24,Chi-Ho,Ng
 2025-12-12,mixed,26,24,Chi-Ho,Ng
 2026-01-05,singles,NA,24,Chi-Ho,Ng
+2026-12-14,mixed,26,24,Chi-Ho,Ng
 2025-03-31,singles,NA,25,Chi-Ho,Ng
 2025-04-21,mixed,26,25,Chi-Ho,Ng
 2025-04-29,mixed,26,25,Chi-Ho,Ng
@@ -702,6 +704,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2025-12-12,mixed,1381,176,Chi-Ho,Ng
 2026-05-22,mixed,1381,176,Chi-Ho,Ng
 2026-12-08,mixed,1381,176,Chi-Ho,Ng
+2026-12-14,mixed,1381,176,Chi-Ho,Ng
 2025-10-17,mixed,1381,177,Chi-Ho,Ng
 2025-10-21,mixed,1381,177,Chi-Ho,Ng
 2025-11-07,mixed,1381,177,Chi-Ho,Ng
@@ -772,6 +775,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-12-03,mixed,1594,201,Chi-Ho,Ng
 2026-12-10,mixed,1594,201,Chi-Ho,Ng
 2026-12-08,mixed,1594,203,Chi-Ho,Ng
+2026-12-14,mixed,1594,203,Chi-Ho,Ng
 2025-09-11,mixed,1381,227,Chi-Ho,Ng
 2025-08-14,mixed,1381,229,Chi-Ho,Ng
 2025-09-12,mixed,1381,229,Chi-Ho,Ng
