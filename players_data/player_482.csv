@@ -1,5 +1,6 @@
 RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-12-14,mixed,1552,37,Jack,Yan
+2026-12-17,mixed,1552,37,Jack,Yan
 2025-10-03,mixed,1227,41,Jack,Yan
 2025-10-07,mixed,1227,41,Jack,Yan
 2025-10-09,mixed,1227,41,Jack,Yan
@@ -444,6 +445,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2025-03-13,mixed,1227,121,Jack,Yan
 2025-05-20,mixed,1227,121,Jack,Yan
 2026-12-14,mixed,1227,121,Jack,Yan
+2026-12-17,mixed,1227,121,Jack,Yan
 2025-03-03,mixed,1227,122,Jack,Yan
 2025-03-31,mixed,1227,122,Jack,Yan
 2025-03-31,mixed,1227,122,Jack,Yan
@@ -770,11 +772,13 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-12-08,mixed,1369,179,Jack,Yan
 2026-12-10,mixed,1451,179,Jack,Yan
 2026-12-14,mixed,1369,179,Jack,Yan
+2026-12-17,mixed,1369,179,Jack,Yan
 2026-05-22,mixed,1451,181,Jack,Yan
 2026-05-29,mixed,1369,181,Jack,Yan
 2026-06-02,mixed,1369,181,Jack,Yan
 2026-12-08,mixed,1451,181,Jack,Yan
 2026-12-14,mixed,1451,181,Jack,Yan
+2026-12-17,mixed,1451,181,Jack,Yan
 2026-05-29,mixed,1451,183,Jack,Yan
 2026-06-02,mixed,1451,183,Jack,Yan
 2026-06-05,mixed,1369,183,Jack,Yan
