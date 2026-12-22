@@ -37,6 +37,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-11-16,singles,NA,1,David,Yang
 2026-11-16,doubles,NA,1,David,Yang
 2026-11-24,doubles,NA,1,David,Yang
+2026-12-21,doubles,NA,1,David,Yang
 2025-02-25,doubles,NA,2,David,Yang
 2025-03-10,singles,NA,2,David,Yang
 2025-03-25,doubles,NA,2,David,Yang
@@ -276,6 +277,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-10-12,mixed,1368,10,David,Yang
 2026-10-13,mixed,1368,10,David,Yang
 2026-10-15,mixed,1368,10,David,Yang
+2026-12-21,singles,NA,10,David,Yang
 2025-04-23,singles,NA,11,David,Yang
 2025-04-27,singles,NA,11,David,Yang
 2025-05-29,doubles,NA,11,David,Yang
@@ -417,6 +419,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2025-10-27,singles,NA,17,David,Yang
 2026-10-28,doubles,NA,17,David,Yang
 2026-11-02,doubles,NA,17,David,Yang
+2026-12-21,mixed,1368,17,David,Yang
 2025-03-07,mixed,1151,18,David,Yang
 2025-03-11,mixed,1151,18,David,Yang
 2025-03-11,mixed,1151,18,David,Yang
@@ -882,6 +885,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-12-08,mixed,1151,128,David,Yang
 2026-12-14,mixed,1151,129,David,Yang
 2026-12-17,mixed,1151,129,David,Yang
+2026-12-21,mixed,1151,131,David,Yang
 2025-07-25,mixed,1368,168,David,Yang
 2025-07-25,mixed,1368,168,David,Yang
 2025-07-29,mixed,1368,168,David,Yang

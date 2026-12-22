@@ -33,6 +33,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2025-09-08,doubles,NA,27,Kelvin,Ho
 2025-12-02,doubles,NA,28,Kelvin,Ho
 2025-12-05,doubles,NA,28,Kelvin,Ho
+2026-12-21,doubles,NA,28,Kelvin,Ho
 2025-02-04,doubles,NA,29,Kelvin,Ho
 2025-08-05,doubles,NA,29,Kelvin,Ho
 2025-09-09,doubles,NA,29,Kelvin,Ho
@@ -163,6 +164,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2025-04-28,doubles,NA,48,Kelvin,Ho
 2026-03-31,doubles,NA,48,Kelvin,Ho
 2026-04-02,doubles,NA,48,Kelvin,Ho
+2026-12-21,mixed,1229,48,Kelvin,Ho
 2025-02-23,singles,NA,49,Kelvin,Ho
 2025-03-03,singles,NA,49,Kelvin,Ho
 2025-04-23,singles,NA,49,Kelvin,Ho
@@ -283,6 +285,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-10-13,mixed,1583,65,Kelvin,Ho
 2026-10-15,mixed,1583,65,Kelvin,Ho
 2026-12-14,singles,NA,65,Kelvin,Ho
+2026-12-21,singles,NA,65,Kelvin,Ho
 2026-08-05,mixed,1555,66,Kelvin,Ho
 2026-08-17,mixed,1555,66,Kelvin,Ho
 2026-08-20,mixed,1555,66,Kelvin,Ho
@@ -465,6 +468,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2025-02-18,mixed,1087,84,Kelvin,Ho
 2025-02-19,mixed,1087,84,Kelvin,Ho
 2026-05-18,singles,NA,84,Kelvin,Ho
+2026-12-21,mixed,1583,84,Kelvin,Ho
 2025-07-01,mixed,1229,85,Kelvin,Ho
 2025-07-02,mixed,1229,85,Kelvin,Ho
 2025-07-03,mixed,1229,85,Kelvin,Ho
@@ -612,6 +616,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2025-09-11,mixed,1229,100,Kelvin,Ho
 2025-11-07,mixed,1229,100,Kelvin,Ho
 2025-11-13,mixed,1229,100,Kelvin,Ho
+2026-12-21,mixed,1555,100,Kelvin,Ho
 2025-05-05,mixed,1087,101,Kelvin,Ho
 2025-05-07,mixed,1087,101,Kelvin,Ho
 2025-05-08,mixed,1087,101,Kelvin,Ho
@@ -1129,6 +1134,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2025-12-05,mixed,1359,175,Kelvin,Ho
 2026-05-29,mixed,1359,175,Kelvin,Ho
 2026-06-02,mixed,1359,175,Kelvin,Ho
+2026-12-21,mixed,1359,175,Kelvin,Ho
 2025-11-01,mixed,1359,176,Kelvin,Ho
 2025-11-05,mixed,1359,176,Kelvin,Ho
 2026-06-05,mixed,1359,177,Kelvin,Ho
@@ -1192,9 +1198,11 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-12-14,mixed,1618,206,Kelvin,Ho
 2026-12-17,mixed,1618,206,Kelvin,Ho
 2026-12-08,mixed,1618,207,Kelvin,Ho
+2026-12-21,mixed,1618,208,Kelvin,Ho
 2026-12-14,mixed,1648,209,Kelvin,Ho
 2026-12-17,mixed,1648,209,Kelvin,Ho
 2026-12-10,mixed,1648,210,Kelvin,Ho
+2026-12-21,mixed,1648,211,Kelvin,Ho
 2025-09-11,mixed,1359,221,Kelvin,Ho
 2025-07-04,mixed,1359,222,Kelvin,Ho
 2025-07-10,mixed,1359,222,Kelvin,Ho

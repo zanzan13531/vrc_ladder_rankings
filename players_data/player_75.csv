@@ -373,6 +373,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-09-01,mixed,513,21,Pedro,Lau
 2026-09-02,mixed,513,21,Pedro,Lau
 2026-10-13,doubles,NA,21,Pedro,Lau
+2026-12-21,mixed,513,21,Pedro,Lau
 2026-10-05,mixed,513,22,Pedro,Lau
 2026-10-08,mixed,513,22,Pedro,Lau
 2026-11-02,mixed,513,22,Pedro,Lau
@@ -424,6 +425,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-11-09,doubles,NA,29,Pedro,Lau
 2026-12-08,mixed,513,30,Pedro,Lau
 2026-12-10,mixed,513,30,Pedro,Lau
+2026-12-21,doubles,NA,30,Pedro,Lau
 2026-06-23,doubles,NA,31,Pedro,Lau
 2026-06-29,doubles,NA,31,Pedro,Lau
 2026-11-16,doubles,NA,31,Pedro,Lau
@@ -458,6 +460,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-12-02,singles,NA,58,Pedro,Lau
 2026-12-08,singles,NA,58,Pedro,Lau
 2026-12-14,singles,NA,60,Pedro,Lau
+2026-12-21,singles,NA,60,Pedro,Lau
 2025-01-27,singles,NA,76,Pedro,Lau
 2025-02-04,singles,NA,76,Pedro,Lau
 2025-02-05,singles,NA,76,Pedro,Lau
@@ -863,6 +866,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-12-17,mixed,958,149,Pedro,Lau
 2026-08-17,mixed,1408,151,Pedro,Lau
 2026-08-20,mixed,1408,151,Pedro,Lau
+2026-12-21,mixed,958,151,Pedro,Lau
 2025-10-13,mixed,1279,152,Pedro,Lau
 2026-01-06,mixed,1279,152,Pedro,Lau
 2026-01-07,mixed,1279,152,Pedro,Lau
@@ -1073,6 +1077,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2025-11-13,mixed,1408,180,Pedro,Lau
 2026-05-29,mixed,1408,180,Pedro,Lau
 2026-06-02,mixed,1408,180,Pedro,Lau
+2026-12-21,mixed,1408,180,Pedro,Lau
 2025-07-04,mixed,1279,181,Pedro,Lau
 2025-07-10,mixed,1279,181,Pedro,Lau
 2025-10-24,mixed,1408,181,Pedro,Lau

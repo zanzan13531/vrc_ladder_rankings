@@ -58,6 +58,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-10-06,singles,NA,4,Jan,Veiel
 2026-11-22,singles,NA,4,Jan,Veiel
 2026-12-08,singles,NA,4,Jan,Veiel
+2026-12-21,singles,NA,4,Jan,Veiel
 2025-01-27,singles,NA,5,Jan,Veiel
 2025-06-17,singles,NA,5,Jan,Veiel
 2025-06-21,singles,NA,5,Jan,Veiel
@@ -434,6 +435,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-10-12,mixed,1158,43,Jan,Veiel
 2026-10-13,mixed,1158,43,Jan,Veiel
 2026-10-15,mixed,1158,43,Jan,Veiel
+2026-12-21,mixed,1268,43,Jan,Veiel
 2025-04-06,mixed,1158,44,Jan,Veiel
 2025-04-07,mixed,1158,44,Jan,Veiel
 2025-04-10,mixed,1158,44,Jan,Veiel
@@ -543,6 +545,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2025-07-01,mixed,1268,63,Jan,Veiel
 2025-07-02,mixed,1268,63,Jan,Veiel
 2025-07-03,mixed,1268,63,Jan,Veiel
+2026-12-21,mixed,1158,63,Jan,Veiel
 2025-06-20,mixed,1189,64,Jan,Veiel
 2025-06-24,mixed,1189,64,Jan,Veiel
 2025-06-26,mixed,1189,64,Jan,Veiel
@@ -901,6 +904,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-12-08,mixed,1189,136,Jan,Veiel
 2026-12-14,mixed,1189,137,Jan,Veiel
 2026-12-17,mixed,1189,137,Jan,Veiel
+2026-12-21,mixed,1189,139,Jan,Veiel
 2026-01-15,mixed,1268,160,Jan,Veiel
 2026-01-15,mixed,1268,160,Jan,Veiel
 2026-01-22,mixed,1268,160,Jan,Veiel

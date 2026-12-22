@@ -85,6 +85,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-11-25,mixed,1517,4,Joanne,Woo
 2026-11-26,mixed,1517,4,Joanne,Woo
 2025-11-24,mixed,1307,5,Joanne,Woo
+2026-12-21,mixed,1517,5,Joanne,Woo
 2026-02-20,mixed,1307,6,Joanne,Woo
 2026-02-23,mixed,1307,6,Joanne,Woo
 2026-02-27,mixed,1307,6,Joanne,Woo
@@ -237,6 +238,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2025-09-07,mixed,1307,32,Joanne,Woo
 2025-09-08,mixed,1307,32,Joanne,Woo
 2025-09-11,mixed,1307,32,Joanne,Woo
+2026-12-21,mixed,1528,32,Joanne,Woo
 2026-10-05,mixed,1528,33,Joanne,Woo
 2026-10-08,mixed,1528,33,Joanne,Woo
 2026-08-17,mixed,1307,34,Joanne,Woo
@@ -362,6 +364,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2025-12-05,mixed,1421,55,Joanne,Woo
 2025-12-05,mixed,1421,55,Joanne,Woo
 2025-12-09,mixed,1421,55,Joanne,Woo
+2026-12-21,mixed,1433,55,Joanne,Woo
 2025-08-18,mixed,1315,56,Joanne,Woo
 2025-08-21,mixed,1315,56,Joanne,Woo
 2026-11-02,mixed,1307,56,Joanne,Woo
@@ -445,8 +448,10 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-12-14,mixed,1608,69,Joanne,Woo
 2026-12-17,mixed,1608,69,Joanne,Woo
 2026-03-03,mixed,1421,70,Joanne,Woo
+2026-12-21,mixed,1307,70,Joanne,Woo
 2025-10-24,mixed,1315,71,Joanne,Woo
 2025-10-30,mixed,1315,71,Joanne,Woo
+2026-12-21,mixed,1608,71,Joanne,Woo
 2026-03-06,mixed,1421,72,Joanne,Woo
 2026-03-12,mixed,1421,72,Joanne,Woo
 2025-11-01,mixed,1315,73,Joanne,Woo
@@ -965,6 +970,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-11-22,mixed,1608,201,Joanne,Woo
 2026-11-25,mixed,1608,201,Joanne,Woo
 2026-11-26,mixed,1608,201,Joanne,Woo
+2026-12-21,mixed,1578,202,Joanne,Woo
 2026-12-01,mixed,1608,203,Joanne,Woo
 2026-12-02,mixed,1608,203,Joanne,Woo
 2026-12-03,mixed,1608,203,Joanne,Woo
@@ -980,5 +986,6 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-12-14,mixed,1636,207,Joanne,Woo
 2026-12-17,mixed,1636,207,Joanne,Woo
 2026-12-08,mixed,1636,208,Joanne,Woo
+2026-12-21,mixed,1636,209,Joanne,Woo
 2025-07-02,mixed,1355,222,Joanne,Woo
 2025-07-03,mixed,1355,222,Joanne,Woo

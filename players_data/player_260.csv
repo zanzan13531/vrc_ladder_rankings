@@ -151,6 +151,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2025-01-30,mixed,532,66,Alex,To
 2025-06-09,mixed,532,66,Alex,To
 2026-12-15,doubles,NA,66,Alex,To
+2026-12-21,doubles,NA,66,Alex,To
 2025-02-19,doubles,NA,67,Alex,To
 2025-02-21,doubles,NA,67,Alex,To
 2025-02-03,mixed,532,68,Alex,To
@@ -436,3 +437,4 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-12-08,mixed,532,138,Alex,To
 2026-12-14,mixed,532,139,Alex,To
 2026-12-17,mixed,532,139,Alex,To
+2026-12-21,mixed,532,141,Alex,To

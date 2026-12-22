@@ -90,6 +90,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-10-12,mixed,1556,41,Albert,Liang
 2026-10-13,mixed,1556,41,Albert,Liang
 2026-10-15,mixed,1556,41,Albert,Liang
+2026-12-21,mixed,1651,41,Albert,Liang
 2025-06-17,doubles,NA,42,Albert,Liang
 2025-07-22,doubles,NA,42,Albert,Liang
 2025-08-18,mixed,1310,42,Albert,Liang
@@ -248,6 +249,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-07-28,mixed,1553,61,Albert,Liang
 2026-07-30,mixed,1553,61,Albert,Liang
 2026-07-30,mixed,1553,61,Albert,Liang
+2026-12-21,mixed,1556,61,Albert,Liang
 2026-08-05,mixed,1553,62,Albert,Liang
 2026-08-17,mixed,1553,62,Albert,Liang
 2026-08-20,mixed,1553,62,Albert,Liang
@@ -411,6 +413,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-11-22,mixed,1379,95,Albert,Liang
 2026-11-25,mixed,1379,95,Albert,Liang
 2026-11-26,mixed,1379,95,Albert,Liang
+2026-12-21,mixed,1553,96,Albert,Liang
 2025-02-19,doubles,NA,97,Albert,Liang
 2025-02-21,doubles,NA,97,Albert,Liang
 2026-02-17,doubles,NA,97,Albert,Liang
@@ -426,6 +429,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-12-17,mixed,1379,100,Albert,Liang
 2025-06-09,mixed,1310,101,Albert,Liang
 2026-03-04,doubles,NA,101,Albert,Liang
+2026-12-21,mixed,1379,102,Albert,Liang
 2025-03-11,doubles,NA,103,Albert,Liang
 2025-03-15,doubles,NA,103,Albert,Liang
 2025-03-17,doubles,NA,103,Albert,Liang
@@ -509,6 +513,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-11-30,doubles,NA,127,Albert,Liang
 2026-12-08,doubles,NA,127,Albert,Liang
 2026-12-15,doubles,NA,127,Albert,Liang
+2026-12-21,doubles,NA,127,Albert,Liang
 2026-06-09,mixed,1379,144,Albert,Liang
 2026-06-11,mixed,1379,144,Albert,Liang
 2026-02-27,mixed,1379,156,Albert,Liang
@@ -682,6 +687,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-12-08,mixed,1578,200,Albert,Liang
 2026-12-14,mixed,1578,200,Albert,Liang
 2026-12-17,mixed,1578,200,Albert,Liang
+2026-12-21,mixed,1578,202,Albert,Liang
 2026-11-10,mixed,1629,203,Albert,Liang
 2026-11-11,mixed,1629,203,Albert,Liang
 2026-11-12,mixed,1629,203,Albert,Liang
@@ -699,6 +705,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2025-09-12,mixed,1379,210,Albert,Liang
 2025-09-23,mixed,1379,210,Albert,Liang
 2026-12-08,mixed,1644,210,Albert,Liang
+2026-12-21,mixed,1644,210,Albert,Liang
 2025-08-01,mixed,1379,211,Albert,Liang
 2025-08-06,mixed,1379,211,Albert,Liang
 2025-08-08,mixed,1379,211,Albert,Liang

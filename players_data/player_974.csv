@@ -46,6 +46,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-06-22,singles,NA,8,Ringo,Tang
 2026-07-07,singles,NA,8,Ringo,Tang
 2026-07-30,singles,NA,8,Ringo,Tang
+2026-12-21,singles,NA,8,Ringo,Tang
 2025-06-23,singles,NA,9,Ringo,Tang
 2025-09-02,singles,NA,9,Ringo,Tang
 2025-10-07,singles,NA,9,Ringo,Tang
@@ -127,6 +128,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-10-22,singles,NA,19,Ringo,Tang
 2026-12-08,mixed,1627,19,Ringo,Tang
 2026-12-10,mixed,1627,19,Ringo,Tang
+2026-12-21,mixed,1627,19,Ringo,Tang
 2026-03-06,mixed,1401,20,Ringo,Tang
 2026-03-12,mixed,1401,20,Ringo,Tang
 2026-09-21,singles,NA,20,Ringo,Tang
@@ -612,6 +614,8 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-11-18,mixed,1510,71,Ringo,Tang
 2026-11-18,mixed,1510,71,Ringo,Tang
 2026-12-15,doubles,NA,72,Ringo,Tang
+2026-12-21,doubles,NA,72,Ringo,Tang
+2026-12-21,mixed,1558,72,Ringo,Tang
 2026-02-09,mixed,1351,73,Ringo,Tang
 2026-02-10,mixed,1351,73,Ringo,Tang
 2026-02-12,mixed,1351,73,Ringo,Tang
@@ -642,6 +646,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-03-20,mixed,1351,81,Ringo,Tang
 2026-03-25,mixed,1351,81,Ringo,Tang
 2026-03-26,mixed,1351,81,Ringo,Tang
+2026-12-21,mixed,1510,81,Ringo,Tang
 2026-03-27,mixed,1351,83,Ringo,Tang
 2026-04-01,mixed,1351,83,Ringo,Tang
 2026-04-02,mixed,1351,83,Ringo,Tang
@@ -891,6 +896,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2025-09-02,mixed,1329,126,Ringo,Tang
 2025-09-04,mixed,1329,126,Ringo,Tang
 2025-09-12,mixed,1329,126,Ringo,Tang
+2026-12-21,mixed,1351,126,Ringo,Tang
 2025-05-20,doubles,NA,127,Ringo,Tang
 2025-05-22,doubles,NA,127,Ringo,Tang
 2025-05-23,doubles,NA,127,Ringo,Tang

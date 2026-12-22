@@ -1,4 +1,5 @@
 RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
+2026-12-21,doubles,NA,48,Tina,Kang
 2026-11-03,doubles,NA,51,Tina,Kang
 2026-11-09,doubles,NA,53,Tina,Kang
 2026-09-14,doubles,NA,54,Tina,Kang
@@ -220,6 +221,7 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-12-08,mixed,1444,119,Tina,Kang
 2026-12-14,mixed,1444,120,Tina,Kang
 2026-12-17,mixed,1444,120,Tina,Kang
+2026-12-21,mixed,1444,122,Tina,Kang
 2025-08-29,doubles,NA,124,Tina,Kang
 2025-09-02,doubles,NA,126,Tina,Kang
 2025-09-08,doubles,NA,126,Tina,Kang
@@ -267,3 +269,4 @@ RankingUpdateDate,Ladder,PairID,Position,FirstName,LastName
 2026-12-17,mixed,1645,211,Tina,Kang
 2026-12-03,mixed,1645,212,Tina,Kang
 2026-12-08,mixed,1645,212,Tina,Kang
+2026-12-21,mixed,1645,213,Tina,Kang
